@@ -1,0 +1,9 @@
+# Ignore sensitive or environment files
+.mozilla/
+.ssh/
+.theia/
+.vnc/
+.viminfo
+.vimrc
+.profile
+.wget-hsts
